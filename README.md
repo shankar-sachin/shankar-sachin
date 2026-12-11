@@ -2,7 +2,7 @@
 
 - 🌲 Student at Tesla STEM High School in Redmond, WA
 - 🏫 Creator of Tycho Labs, an AI/SI-powered learning platform for everyone, with extensive accessibility settings
-- 🧑‍💻 Developer of Bouncer, the best local AI/SI studio with a great number of tools for tweaking your favorite open-source models
+- 🧑‍💻 Developer of Bouncer, the most featured local AI/SI studio with a great number of tools for tweaking your favorite open-source models and a pure-Rust version called Ignis for lower-hardware desktops
 - 💻 Created and trained `fermi-tellus-1` and `fermi-solem-1`, two open-source LLMs for precise accurate physics (1-30M), trained completely from scratch
 - 📐 Created `Noether`, a symbolic math Python library tuned for ML-based use and `Noether.js`, a JavaScript/TypeScript equivalent
 - 🏆 1st Place at the 2026 Washington State Science Olympiad Tournament
